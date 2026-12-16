@@ -1,5 +1,5 @@
 # forecasting_methods.R
-# Purpose: Apply all required forecasting methods to ts_train
+# Purpose: Apply all required forecasting methods to ts_train 
 
 library(forecast)
 
